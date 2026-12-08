@@ -1,0 +1,36 @@
+body {
+font-family: Arial, sans-serif;
+margin: 0;
+padding: 0;
+background-color: #f9f8f4;
+color: #222222;
+line-height: 1.6;
+}
+
+header {
+background-color: #2e6f40;
+color: #ffffff;
+padding: 16px 24px;
+}
+
+nav a {
+color: #ffffff;
+margin-right: 16px;
+text-decoration: none;
+font-weight: bold;
+}
+
+main {
+max-width: 800px;
+margin: 24px auto;
+padding: 0 16px;
+}
+
+.recipe-card,
+#about {
+background-color: #ffffff;
+padding: 20px;
+margin-bottom: 20px;
+border-radius: 8px;
+border: 1px solid #dddddd;
+}
